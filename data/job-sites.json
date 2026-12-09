@@ -237,6 +237,16 @@
       "table": "project",
       "so": "SO2611-116",
       "place": "aonang-colors"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-013",
+      "place": "ban-paiboon-aiew"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-017",
+      "place": "dinso-resort"
     }
   ]
 }
