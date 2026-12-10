@@ -584,6 +584,36 @@
         "aonang colors",
         "สามพีสองเอ็ม"
       ]
+    },
+    {
+      "id": "ban-paiboon-aiew",
+      "name": "บ้านส่วนตัวคุณไพบูลย์ เอี่ยวผดุง",
+      "precision": "exact",
+      "lat": 7.8848069,
+      "lng": 98.3833691,
+      "area": "ตลาดเหนือ เมืองภูเก็ต",
+      "source": "user",
+      "sourceUrl": "https://maps.app.goo.gl/qpkFXDh5AkWGHVLU7",
+      "aliases": [
+        "คุณไพบูลย์ เอี่ยวผดุง",
+        "บ้านส่วนตัวคุณไพบูลย์ เอี่ยวผดุง"
+      ],
+      "note": "ที่อยู่: 135 ถ.กระบี่ ต.ตลาดเหนือ อ.เมืองภูเก็ต"
+    },
+    {
+      "id": "dinso-resort",
+      "name": "Dinso Resort & Villas Phuket",
+      "precision": "exact",
+      "lat": 7.8878174,
+      "lng": 98.303881,
+      "area": "ป่าตอง ภูเก็ต",
+      "source": "user",
+      "sourceUrl": "https://maps.app.goo.gl/Y9RZC9gMtZ5sRbbQ7",
+      "aliases": [
+        "dinso resort",
+        "dinso resort & villas",
+        "โครงการดินสอรีสอร์ท"
+      ]
     }
   ]
 }
