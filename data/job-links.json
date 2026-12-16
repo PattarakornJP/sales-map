@@ -842,6 +842,27 @@
       "lng": 98.82,
       "precision": "approximate",
       "source": "pe-jobs data/locations.json Red Ginger (SO2510-095)"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-062",
+      "zone": "กมลา",
+      "hotel": "Paresa",
+      "how": "exact"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-063",
+      "zone": "กมลา",
+      "hotel": "Paresa",
+      "how": "exact"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-064",
+      "zone": "กมลา",
+      "hotel": "Paresa",
+      "how": "exact"
     }
   ]
 }
