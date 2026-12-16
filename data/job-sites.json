@@ -247,6 +247,11 @@
       "table": "project",
       "so": "SO2612-017",
       "place": "dinso-resort"
+    },
+    {
+      "table": "project",
+      "so": "SO2612-059",
+      "place": "twinpalms-surin"
     }
   ]
 }

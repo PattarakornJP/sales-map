@@ -614,6 +614,24 @@
         "dinso resort & villas",
         "โครงการดินสอรีสอร์ท"
       ]
+    },
+    {
+      "id": "twinpalms-surin",
+      "name": "Twinpalms Phuket",
+      "precision": "map",
+      "lat": 7.9776007,
+      "lng": 98.2810633,
+      "area": "หาดสุรินทร์ ภูเก็ต",
+      "source": "OpenStreetMap node 2498059228 Twinpalms Phuket",
+      "sourceUrl": "https://www.openstreetmap.org/node/2498059228",
+      "aliases": [
+        "twinpalms",
+        "twinpalms phuket",
+        "twinpalms hotels & resorts",
+        "twinpalms hotels and resorts",
+        "twinpalms surin"
+      ],
+      "note": "Twinpalms Hotels & Resorts ที่หาดสุรินทร์ 106/46 หมู่ 3 ถนนหาดสุรินทร์ เชิงทะเล"
     }
   ]
 }
